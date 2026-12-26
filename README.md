@@ -117,14 +117,13 @@ My personal portfolio website project.
 `HTML`
 
 ---
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=akrammemom1353-bot&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="Akram's GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=akrammemom1353-bot&show_icons=true&theme=chartreuse-dark" alt="Akram's GitHub Stats" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrammemom1353-bot&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" alt="Akram's Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrammemom1353-bot&layout=compact&theme=chartreuse-dark" alt="Akram's Top Languages" />
 
 </div>
 
@@ -133,8 +132,9 @@ My personal portfolio website project.
 [![GitHub Streak](https://streak-stats.demolab.com?user=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&background=0D1117)](https://git.io/streak-stats)
 
 </div>
-
 ---
+
+
 ## 🎯 Currently Working On
 
 ```
