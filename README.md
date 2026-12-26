@@ -17,19 +17,18 @@
 
 ---
 
-## 🧠 Who Am I?
+## 👋 Who Am I?
 
-> 🚀 **Full Stack Developer** from Ahmedabad, India — specializing in **AI-powered web applications**, RAG systems, and business automation tools.
+> 🎓 **Computer Science student in my 6th semester**, based in Ahmedabad, India. I’m learning web development and building projects to grow my skills.
 
-- 🔭 Currently building **AI-powered web apps** with TypeScript, Node.js & LLMs
-- 🤖 Deep-diving into **RAG pipelines**, vector databases, and AI-driven e-commerce engines
-- 💼 Open to **freelance projects**, **collabs**, and **full-time roles**
-- 🌱 Philosophy: *Ship fast, learn faster, iterate always*
-- 🎯 Focus: **AI × Business Automation** — making real products that solve real problems
-- 📍 Based in **Ahmedabad, India** | Available remotely worldwide
-- 📞 Phone: [+91 6355090297](tel:+916355090297)
-
----
+- 💻 Learning **Full Stack Development** with JavaScript, React, Node.js, and MongoDB
+- 🚀 Building projects to practice frontend and backend development
+- 🤖 Exploring **AI tools and applications**
+- 📚 Currently focused on improving my coding and problem-solving skills
+- 🤝 Open to learning, collaborating on student projects, and internship opportunities
+- 📍 Based in **Ahmedabad, India**
+- 📞 **Phone:** [+91 6355090297](tel:+916355090297)
+- 📧 **Email:** [akrammemom1353@gmail.com](mailto:akrammemom1353@gmail.com)
 
 ## 🛠️ Tech Stack
 
