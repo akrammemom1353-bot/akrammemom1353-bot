@@ -2,18 +2,19 @@
 
 # Mohmmad Akram Memon
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%9A%80;AI+%2F+RAG+Systems+Builder+%F0%9F%A4%96;MERN+%2B+TypeScript+Enthusiast;Building+AI-Powered+Products+%F0%9F%92%A1;Open+to+Collabs+%26+Freelance+%F0%9F%A4%9D" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%F0%9F%8E%93;Learning+Full+Stack+Development+%F0%9F%92%BB;Building+Projects+and+Learning+Every+Day+%F0%9F%9A%80;Exploring+AI+%F0%9F%A4%96" alt="Typing SVG" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-mohammadaman.in-00F5A0?style=for-the-badge&logoColor=white)](https://www.mohammadaman.in/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad_Aman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-aman-memon/)
-[![GitHub](https://img.shields.io/badge/GitHub-amanComeerciax-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amanComeerciax)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-My_Website-00F5A0?style=for-the-badge&logoColor=white)]([YOUR_PORTFOLIO_LINK])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_LINK])
+[![GitHub](https://img.shields.io/badge/GitHub-My_Projects-181717?style=for-the-badge&logo=github&logoColor=white)]([YOUR_GITHUB_LINK])
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akrammemom1353@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=amanComeerciax&color=00f5a0&style=flat-square&label=Profile+Views" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00f5a0&style=flat-square&label=Profile+Views" alt="Profile Views"/>
 
 </div>
+
 
 ---
 
