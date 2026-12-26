@@ -61,48 +61,60 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-
 ## 🚀 Featured Projects
 
-### 🤖 [AI Upsell Engine](https://github.com/amanComeerciax/Ai_Upsell_Engine)
-> Intelligent upsell recommendation system that uses AI to automatically boost e-commerce revenue. Analyzes user behavior and product data to serve the right offer at the right moment.
+### 🕌 [Dikr-e-Rasool](https://github.com/akrammemom1353-bot/Dikr-e-Rasool)
+A full-stack Islamic web application with secure authentication, Google Sign-In, email verification, password recovery, location-based prayer timings, Digital Tasbeeh, and Durood Sharif.
 
-`TypeScript` · `AI/LLM` · `E-commerce` · `Automation`
-
----
-
-### 🔍 [LeadFinder AI](https://github.com/amanComeerciax/LeadFinder-AI)
-> AI-powered B2B lead generation tool — finds, qualifies, and manages potential customers automatically. Built to save hours of manual prospecting.
-
-`JavaScript` · `AI` · `Automation` · `CRM`
+`JavaScript` · `Authentication` · `Islamic Web App`
 
 ---
 
-### 📚 [Machine Learning & RAG Basics](https://github.com/amanComeerciax/Machine_Learning_AI_RAG_Basics)
-> Hands-on exploration of ML fundamentals and Retrieval-Augmented Generation (RAG) systems. Covers embeddings, vector search, and LLM chaining.
+### 🏋️ [Tycoon-Fitness](https://github.com/akrammemom1353-bot/Tycoon-Fitness)
+A Flutter-based gym management application with Google Login, user profiles, workout management, payment management, and email notifications.
 
-`JavaScript` · `ML` · `RAG` · `LLMs` · `Embeddings`
-
----
-
-### 🎬 [MyTube](https://github.com/amanComeerciax/my_tube)
-> A YouTube-inspired full-stack video streaming platform built with the MERN stack. Covers auth, video upload, comments, and real-time feed.
-
-`JavaScript` · `MongoDB` · `Express` · `React` · `Node.js`
+`Dart` · `Flutter` · `Gym Management`
 
 ---
 
-### 💬 [MERN AI Chatbot](https://github.com/amanComeerciax/day1_chatbot_mern_ai)
-> The project that kicked off my AI journey — a full-stack AI chatbot with context memory, OpenAI integration, and a clean chat UI.
+### 💎 [Shahji-Jewellers](https://github.com/akrammemom1353-bot/Shahji-Jewellers)
+An online jewellery store where users can browse products, view product details, and manage a shopping cart.
 
-`JavaScript` · `MERN` · `OpenAI` · `Chatbot`
+`PHP` · `MySQL` · `HTML` · `CSS`
 
 ---
 
-### 🐳 [Docker Demo](https://github.com/amanComeerciax/docker_demo)
-> Hands-on containerization examples covering Dockerfiles, multi-container setups, volumes, and networking fundamentals.
+### 🌦️ [WeatherApp](https://github.com/akrammemom1353-bot/WeatherApp)
+A mobile-friendly weather app with dark and light themes, dynamic backgrounds, and city search or current-location weather.
 
-`JavaScript` · `Docker` · `DevOps`
+`HTML` · `Weather API` · `Responsive Design`
+
+---
+
+### 🧠 [Tech-Quiz-App](https://github.com/akrammemom1353-bot/Tech-Quiz-App)
+An interactive quiz app with API-based questions, a countdown timer, progress tracking, keyboard support, and score calculation.
+
+`JavaScript` · `HTML` · `CSS` · `API`
+
+---
+
+### 🎨 [Glamour-Dry](https://github.com/akrammemom1353-bot/Glamour-Dry)
+A TypeScript project.
+
+`TypeScript`
+
+---
+
+### 🌐 [My Portfolio](https://github.com/akrammemom1353-bot/my-portfolio)
+My personal portfolio website project.
+
+`CSS`
+
+---
+
+### ⏳ [TimeVault](https://github.com/akrammemom1353-bot/TimeVault)
+
+`HTML`
 
 ---
 
