@@ -10,6 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Akram_Memon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akram-memon-3453a8349/)
 [![GitHub](https://img.shields.io/badge/GitHub-akrammemom1353--bot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akrammemom1353-bot)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akrammemom1353@gmail.com)
+<br/>
 <img src="https://komarev.com/ghpvc/?username=akrammemom1353-bot&color=00f5a0&style=flat-square&label=Profile+Views" alt="Profile Views"/>
 
 
