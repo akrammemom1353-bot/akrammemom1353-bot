@@ -122,19 +122,19 @@ My personal portfolio website project.
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=amanComeerciax&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanComeerciax&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=akrammemom1353-bot&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="Akram's GitHub Stats"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrammemom1353-bot&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" alt="Akram's Top Languages"/>
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=amanComeerciax&theme=chartreuse-dark&hide_border=true&background=0D1117)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&background=0D1117)](https://git.io/streak-stats)
 
 </div>
 
 ---
-
 ## 🎯 Currently Working On
 
 ```
