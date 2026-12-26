@@ -138,31 +138,28 @@ My personal portfolio website project.
 ## 🎯 Currently Working On
 
 ```
-🔨 AI-powered product recommendation engine (RAG + Vector DB)
-📦 SaaS boilerplate with Next.js + Auth + AI integration
-🧪 Experimenting with LangGraph for multi-agent workflows
+📚 Learning full stack development and improving my coding skills
+🚀 Building and polishing my web development projects
+🤖 Exploring AI tools and learning how to use them in apps
 ```
 
 ---
 
-## 💼 Hire Me / Collaborate
 
-Got a project idea? Let's build something great together.
+## 💼 Contact Me
 
-- 🌐 **Portfolio:** [mohammadaman.in](https://www.mohammadaman.in/)
 - 📧 **Email:** [akrammemom1353@gmail.com](mailto:akrammemom1353@gmail.com)
 - 📞 **Phone:** [+91 6355090297](tel:+916355090297)
 - 📍 **Location:** Ahmedabad, India
-- 💼 **LinkedIn:** [mohammad-aman-memon](https://www.linkedin.com/in/mohammad-aman-memon/)
-- 💻 **GitHub:** [amanComeerciax](https://github.com/amanComeerciax)
+- 💼 **LinkedIn:** [Akram Memon](https://www.linkedin.com/in/akram-memon-3453a8349/)
+- 💻 **GitHub:** [akrammemom1353-bot](https://github.com/akrammemom1353-bot)
 
 ---
 
 <div align="center">
 
-*"Ship fast, learn faster."* 🚀
+*"Learning, building, and improving every day."* 🚀
 
-**⭐ If you like my work, consider starring my repos — it helps a lot!**
+**⭐ If you like my projects, feel free to star the repositories!**
 
 </div>
-
