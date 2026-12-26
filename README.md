@@ -121,17 +121,12 @@ My personal portfolio website project.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akrammemom1353-bot&show_icons=true&theme=chartreuse-dark" alt="Akram's GitHub Stats" />
+<img height="180em" src="https://github-readme-stats-5uo1.vercel.app/api?username=akrammemom1353-bot&show_icons=true&theme=chartreuse-dark" alt="Akram's GitHub Stats"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akrammemom1353-bot&layout=compact&theme=chartreuse-dark" alt="Akram's Top Languages" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&background=0D1117)](https://git.io/streak-stats)
+<img height="180em" src="https://github-readme-stats-5uo1.vercel.app/api/top-langs/?username=akrammemom1353-bot&layout=compact&theme=chartreuse-dark" alt="Akram's Top Languages"/>
 
 </div>
+
 ---
 
 
