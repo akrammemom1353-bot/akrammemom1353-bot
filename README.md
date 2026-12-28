@@ -21,7 +21,7 @@
 
 ## 👋 Who Am I?
 
-> 🎓 **Computer Science student in my 6th semester**, based in Ahmedabad, India. I’m learning web development and building projects to grow my skills.
+> 🎓 **Computer Application student in my 6th semester**, based in Ahmedabad, India. I’m learning web development and building projects to grow my skills.
 
 - 💻 Learning **Full Stack Development** with JavaScript, React, Node.js, and MongoDB
 - 🚀 Building projects to practice frontend and backend development
