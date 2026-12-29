@@ -2,7 +2,7 @@
 
 # Mohmmad Akram Memon
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%F0%9F%8E%93;Learning+Full+Stack+Development+%F0%9F%92%BB;Building+Projects+and+Learning+Every+Day+%F0%9F%9A%80;Exploring+AI+%F0%9F%A4%96" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=Computer+Application+Student+%F0%9F%8E%93;Learning+Full+Stack+Development+%F0%9F%92%BB;Building+Projects+and+Learning+Every+Day+%F0%9F%9A%80;Exploring+AI+%F0%9F%A4%96" alt="Typing SVG" />
 
 <br/>
 
