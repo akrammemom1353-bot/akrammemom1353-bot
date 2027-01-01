@@ -131,8 +131,9 @@ My personal portfolio website showcasing my work.
 </td>
 </tr>
 </table>
----
-## 📊 GitHub Stats
+
+
+📊 GitHub Stats
 
 <div align="center">
 
@@ -177,5 +178,9 @@ My personal portfolio website showcasing my work.
 *"Learning, building, and improving every day."* 🚀
 
 **⭐ If you like my projects, feel free to star the repositories!**
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,100:0D1117&height=100&section=footer" width="100%" alt="" />
+
 
 </div>
