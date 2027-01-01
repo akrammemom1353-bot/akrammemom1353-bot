@@ -146,9 +146,9 @@ My personal portfolio website showcasing my work.
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&background=0D1117)](https://git.io/streak-stats)
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&area=true" width="100%" alt="Activity graph" />
+
 </div>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&area=true" width="100%" alt="Activity graph" />
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00F5A0,100:0D1117&height=3" width="100%" />
 
