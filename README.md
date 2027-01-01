@@ -74,55 +74,63 @@
 
 ---
 ## 🚀 Featured Projects
-
+ 
+<table>
+<tr>
+<td width="50%" valign="top">
+ 
 ### 🕌 [Dikr-e-Rasool](https://github.com/akrammemom1353-bot/Dikr-e-Rasool)
-A full-stack Islamic web application with secure authentication, Google Sign-In, email verification, password recovery, location-based prayer timings, Digital Tasbeeh, and Durood Sharif.
-
-`JavaScript` · `Authentication` · `Islamic Web App`
-
----
-
+Full-stack Islamic web app with secure login, Google Sign-In, prayer timings, Digital Tasbeeh and Durood Sharif.
+ 
+`JavaScript` `Authentication`
+ 
+</td>
+<td width="50%" valign="top">
+ 
 ### 🏋️ [Tycoon-Fitness](https://github.com/akrammemom1353-bot/Tycoon-Fitness)
-A Flutter-based gym management application with Google Login, user profiles, workout management, payment management, and email notifications.
-
-`Dart` · `Flutter` · `Gym Management`
-
----
-
+Gym management app with Google Login, workouts, payments and email notifications.
+ 
+`Flutter` `Dart`
+ 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+ 
 ### 💎 [Shahji-Jewellers](https://github.com/akrammemom1353-bot/Shahji-Jewellers)
-An online jewellery store where users can browse products, view product details, and manage a shopping cart.
-
-`PHP` · `MySQL` · `HTML` · `CSS`
-
----
-
+Online jewellery store with product browsing, details and shopping cart.
+ 
+`PHP` `MySQL`
+ 
+</td>
+<td width="50%" valign="top">
+ 
 ### 🌦️ [WeatherApp](https://github.com/akrammemom1353-bot/WeatherApp)
-A mobile-friendly weather app with dark and light themes, dynamic backgrounds, and city search or current-location weather.
-
-`HTML` · `Weather API` · `Responsive Design`
-
----
-
+Mobile-friendly weather app with dark/light themes, dynamic backgrounds and location search.
+ 
+`HTML` `Weather API`
+ 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+ 
 ### 🧠 [Tech-Quiz-App](https://github.com/akrammemom1353-bot/Tech-Quiz-App)
-An interactive quiz app with API-based questions, a countdown timer, progress tracking, keyboard support, and score calculation.
-
-`JavaScript` · `HTML` · `CSS` · `API`
-
----
-
-### 🎨 [Glamour-Dry](https://github.com/akrammemom1353-bot/Glamour-Dry)
-A TypeScript project.
-
-`TypeScript`
-
----
-
+API-based quiz with countdown timer, progress tracking, keyboard support and scoring.
+ 
+`JavaScript` `API`
+ 
+</td>
+<td width="50%" valign="top">
+ 
 ### 🌐 [My Portfolio](https://github.com/akrammemom1353-bot/my-portfolio)
-My personal portfolio website project.
-
+My personal portfolio website showcasing my work.
+ 
 `CSS`
-
-
+ 
+</td>
+</tr>
+</table>
 ---
 ## 📊 GitHub Stats
 
