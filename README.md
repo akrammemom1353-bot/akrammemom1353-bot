@@ -19,7 +19,7 @@
 </div>
 
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00F5A0,100:0D1117&height=3" width="100%" />
 
 ## 👋 Who Am I?
 
@@ -133,7 +133,7 @@ My personal portfolio website showcasing my work.
 </table>
 
 
-📊 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -146,11 +146,11 @@ My personal portfolio website showcasing my work.
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&background=0D1117)](https://git.io/streak-stats)
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&area=true" width="100%" alt="Activity graph" />
 </div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=akrammemom1353-bot&theme=chartreuse-dark&hide_border=true&area=true" width="100%" alt="Activity graph" />
 
----
-
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00F5A0,100:0D1117&height=3" width="100%" />
 
 ## 🎯 Currently Working On
 
@@ -160,7 +160,7 @@ My personal portfolio website showcasing my work.
 🤖 Exploring AI tools and learning how to use them in apps
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00F5A0,100:0D1117&height=3" width="100%" />
 
 
 ## 💼 Contact Me
@@ -171,7 +171,7 @@ My personal portfolio website showcasing my work.
 - 💼 **LinkedIn:** [Akram Memon](https://www.linkedin.com/in/akram-memon-3453a8349/)
 - 💻 **GitHub:** [akrammemom1353-bot](https://github.com/akrammemom1353-bot)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:00F5A0,100:0D1117&height=3" width="100%" />
 
 <div align="center">
 
